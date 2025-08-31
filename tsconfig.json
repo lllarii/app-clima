@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "allowJs": false,
+    "baseUrl": "./src",
+    "types": ["vite/client", "node", "jest"]
+  },
+  "include": [ "src/**/*", "jest.config.js",  "**/*.test.ts",
+    "**/*.spec.ts"],
+  "exclude": ["node_modules", "dist"]
+}
